@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html ng-app>
+<head>
+    <title>AngularJS Registration Form</title>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+
+</head>
+
+<body>
+
+    <h2>Registration Form</h2>
+
+    <form>
+
+        <!-- Name -->
+        <label>Enter your Name:</label>
+        <input type="text" ng-model="username">
+        <br><br>
+
+        <!-- Email -->
+        <label>Enter your Email:</label>
+        <input type="email" ng-model="email">
+        <br><br>
+
+        <!-- Phone -->
+        <label>Enter Phone No:</label>
+        <input type="tel" ng-model="phone">
+        <br><br>
+
+        <!-- Gender -->
+        <label>Select Gender:</label>
+        <input type="radio" ng-model="gender" value="Male"> Male
+        <input type="radio" ng-model="gender" value="Female"> Female
+        <input type="radio" ng-model="gender" value="Other"> Other
+        <br><br>
+
+        <!-- Department -->
+        <label>Select Department:</label>
+        <select ng-model="department">
+            <option value="">Select Department</option>
+            <option value="CO">CO</option>
+            <option value="ENTC">ENTC</option>
+            <option value="Civil">Civil</option>
+            <option value="Electrical">Electrical</option>
+        </select>
+        <br><br>
+
+        <!-- Submit Button -->
+        <button type="button" ng-click="submitted = true">
+            Submit
+        </button>
+
+        <br><br>
+
+        <!-- Display Output -->
+        <div ng-show="submitted">
+
+            <h3>Your Name is: {{ username }}</h3>
+            <h3>Your Email is: {{ email }}</h3>
+            <h3>Your Phone No is: {{ phone }}</h3>
+            <h3>Your Gender is: {{ gender }}</h3>
+            <h3>Your Department is: {{ department }}</h3>
+
+        </div>
+
+    </form>
+
+</body>
+</html>
